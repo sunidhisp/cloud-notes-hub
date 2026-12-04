@@ -1,0 +1,130 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>Trash — Cloud Notes</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/static/css/styles.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar glass">
+
+        <div class="brand">
+
+            <span class="brand-dot"></span>
+            Cloud Notes
+
+        </div>
+
+
+        <a
+            href="/dashboard.html"
+            class="nav-item"
+        >
+            📒 All notes
+        </a>
+
+
+        <a
+            href="/history.html"
+            class="nav-item"
+        >
+            📜 History
+        </a>
+
+
+        <a
+            href="/trash.html"
+            class="nav-item active"
+        >
+            🗑️ Trash
+        </a>
+
+
+        <a
+            href="/profile.html"
+            class="nav-item"
+        >
+            👤 Profile
+        </a>
+
+
+        <div class="spacer"></div>
+
+    </aside>
+
+
+    <main class="main">
+
+        <div class="topbar">
+
+            <h1>
+                Trash
+            </h1>
+
+        </div>
+
+
+        <div id="trashList">
+
+            <div class="empty">
+
+                <div class="em">
+                    🗑️
+                </div>
+
+                <p>
+                    Loading trash…
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<div
+    class="toast-wrap"
+    id="toasts"
+></div>
+
+
+<script
+    type="module"
+    src="/static/js/trash.js"
+></script>
+
+<script
+    type="module"
+    src="/static/js/ui.js"
+></script>
+
+</body>
+
+</html>

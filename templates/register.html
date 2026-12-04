@@ -1,0 +1,150 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>Sign up — Cloud Notes</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/static/css/styles.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="auth-wrap">
+
+    <div class="auth-card glass">
+
+        <div
+            class="brand"
+            style="margin-bottom:18px;"
+        >
+
+            <span class="brand-dot"></span>
+            Cloud Notes
+
+        </div>
+
+
+        <h1>
+            Create your account ✨
+        </h1>
+
+        <p class="sub">
+            Start taking notes.
+        </p>
+
+
+        <form
+            class="form"
+            id="registerForm"
+        >
+
+            <div>
+
+                <label for="name">
+                    Display name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    required
+                    minlength="2"
+                    placeholder="Your name"
+                >
+
+            </div>
+
+
+            <div>
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    required
+                    autocomplete="email"
+                    placeholder="you@example.com"
+                >
+
+            </div>
+
+
+            <div>
+
+                <label for="password">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    required
+                    minlength="6"
+                    autocomplete="new-password"
+                    placeholder="At least 6 characters"
+                >
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="btn btn-primary"
+            >
+                Create account
+            </button>
+
+        </form>
+
+
+        <p class="switch">
+
+            Already have an account?
+
+            <a href="/login.html">
+                Log in
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+
+<div
+    class="toast-wrap"
+    id="toasts"
+></div>
+
+
+<script
+    type="module"
+    src="/static/js/auth.js"
+></script>
+
+</body>
+
+</html>

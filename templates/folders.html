@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>Folders — Cloud Notes</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/static/css/styles.css"
+    >
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar glass">
+
+        <div class="brand">
+            <span class="brand-dot"></span>
+            Cloud Notes
+        </div>
+
+        <a
+            href="/dashboard.html"
+            class="nav-item"
+        >
+            📒 All notes
+        </a>
+
+        <a
+            href="/dashboard.html?view=pinned"
+            class="nav-item"
+        >
+            📌 Pinned
+        </a>
+
+        <a
+            href="/dashboard.html?view=recent"
+            class="nav-item"
+        >
+            🕐 Recent
+        </a>
+
+        <a
+            href="/folders.html"
+            class="nav-item active"
+        >
+            📁 Folders
+        </a>
+
+        <a
+            href="/history.html"
+            class="nav-item"
+        >
+            📜 History
+        </a>
+
+        <a
+            href="/trash.html"
+            class="nav-item"
+        >
+            🗑️ Trash
+        </a>
+
+        <a
+            href="/profile.html"
+            class="nav-item"
+        >
+            👤 Profile
+        </a>
+
+        <div class="spacer"></div>
+
+        <button
+            type="button"
+            class="nav-item"
+            id="themeToggle"
+        >
+            🌙 Toggle theme
+        </button>
+
+        <button
+            type="button"
+            class="nav-item"
+            id="logoutBtn"
+        >
+            🚪 Log out
+        </button>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <!-- TOP BAR -->
+        <div class="topbar">
+
+            <div style="flex:1; min-width:220px;">
+
+                <h1 class="dashboard-heading">
+                    Folders
+                </h1>
+
+                <p
+                    style="
+                        margin-top:6px;
+                        color:var(--text-soft);
+                        font-size:14px;
+                    "
+                >
+                    Organize your notes into folders
+                </p>
+
+            </div>
+
+
+            <div class="search">
+
+                <span>🔍</span>
+
+                <input
+                    type="search"
+                    id="folderSearch"
+                    placeholder="Search folders..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+            <button
+                type="button"
+                class="btn btn-primary"
+                id="newFolderBtn"
+            >
+                + New folder
+            </button>
+
+        </div>
+
+
+        <!-- FOLDER GRID -->
+        <section
+            class="notes-grid"
+            id="foldersGrid"
+        ></section>
+
+
+        <!-- EMPTY STATE -->
+        <div
+            class="empty"
+            id="emptyState"
+        >
+
+            <div class="em">
+                📁
+            </div>
+
+            <p>
+                No folders found.
+            </p>
+
+            <p style="margin-top:8px;">
+                Create your first folder with
+                <strong>+ New folder</strong>.
+            </p>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<!-- MOBILE FAB -->
+<button
+    type="button"
+    class="fab"
+    id="fabBtn"
+    title="Create a new folder"
+>
+    +
+</button>
+
+
+<!-- CREATE FOLDER MODAL -->
+<div
+    class="modal-backdrop"
+    id="folderModal"
+>
+
+    <div class="modal glass">
+
+        <h2 style="margin-bottom:18px;">
+            Create folder
+        </h2>
+
+        <input
+            type="text"
+            id="folderName"
+            class="title-input"
+            placeholder="Folder name"
+            maxlength="100"
+            autocomplete="off"
+        >
+
+        <div class="footer">
+
+            <span></span>
+
+            <div class="modal-actions">
+
+                <button
+                    type="button"
+                    class="btn btn-ghost"
+                    id="closeFolderModalBtn"
+                >
+                    Cancel
+                </button>
+
+                <button
+                    type="button"
+                    class="btn btn-primary"
+                    id="saveFolderBtn"
+                >
+                    Create
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- TOASTS -->
+<div
+    class="toast-wrap"
+    id="toasts"
+></div>
+
+
+<script
+    type="module"
+    src="/static/js/folders.js"
+></script>
+
+<script
+    type="module"
+    src="/static/js/ui.js"
+></script>
+
+</body>
+</html>

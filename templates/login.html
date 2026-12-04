@@ -1,0 +1,132 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+
+  <title>Log in — Cloud Notes</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='css/styles.css') }}"
+  >
+
+</head>
+
+
+<body>
+
+  <div class="auth-wrap">
+
+    <div class="auth-card glass">
+
+      <div class="brand auth-brand">
+
+        <span class="brand-dot"></span>
+
+        Cloud Notes
+
+      </div>
+
+
+      <h1>
+        Welcome back 👋
+      </h1>
+
+
+      <p class="sub">
+        Log in to access your notes anywhere.
+      </p>
+
+
+      <form
+        class="form"
+        id="loginForm"
+      >
+
+        <div>
+
+          <label for="email">
+            Email
+          </label>
+
+          <input
+            type="email"
+            id="email"
+            required
+            autocomplete="email"
+            placeholder="you@school.edu"
+          >
+
+        </div>
+
+
+        <div>
+
+          <label for="password">
+            Password
+          </label>
+
+          <input
+            type="password"
+            id="password"
+            required
+            minlength="6"
+            autocomplete="current-password"
+            placeholder="••••••••"
+          >
+
+        </div>
+
+
+        <button
+          type="submit"
+          class="btn btn-primary"
+        >
+          Log in
+        </button>
+
+      </form>
+
+
+      <p class="switch">
+
+        No account?
+
+        <a href="/register.html">
+          Create one
+        </a>
+
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <div
+    class="toast-wrap"
+    id="toasts"
+  ></div>
+
+
+  <script
+    type="module"
+    src="{{ url_for('static', filename='js/auth.js') }}"
+  ></script>
+
+</body>
+
+</html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>Cloud Notes</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/static/css/styles.css"
+    >
+
+</head>
+
+
+<body>
+
+<nav class="landing-nav">
+
+    <div class="brand">
+        <span class="brand-dot"></span>
+        Cloud Notes
+    </div>
+
+    <div style="
+        display:flex;
+        gap:10px;
+    ">
+
+        <a
+            href="/login.html"
+            class="btn btn-ghost"
+        >
+            Log in
+        </a>
+
+        <a
+            href="/register.html"
+            class="btn btn-primary"
+        >
+            Sign up
+        </a>
+
+    </div>
+
+</nav>
+
+
+<section class="hero">
+
+    <h1>
+        Your notes,
+        <br>
+        <span>
+            everywhere you study.
+        </span>
+    </h1>
+
+    <p>
+        A clean cloud-style notes app
+        for students. Organize notes,
+        folders and ideas in one place.
+    </p>
+
+    <div class="cta">
+
+        <a
+            href="/register.html"
+            class="btn btn-primary"
+        >
+            Get started — it's free
+        </a>
+
+        <a
+            href="/login.html"
+            class="btn btn-ghost"
+        >
+            I already have an account
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="features">
+
+    <div class="feature glass">
+
+        <div class="icon">
+            ☁️
+        </div>
+
+        <h3>
+            Local cloud storage
+        </h3>
+
+        <p>
+            Your notes are stored in
+            your LocalStack S3 environment.
+        </p>
+
+    </div>
+
+
+    <div class="feature glass">
+
+        <div class="icon">
+            📁
+        </div>
+
+        <h3>
+            Folders
+        </h3>
+
+        <p>
+            Organize different groups
+            of notes into folders.
+        </p>
+
+    </div>
+
+
+    <div class="feature glass">
+
+        <div class="icon">
+            🔍
+        </div>
+
+        <h3>
+            Search
+        </h3>
+
+        <p>
+            Quickly find notes by
+            title, content or tags.
+        </p>
+
+    </div>
+
+
+    <div class="feature glass">
+
+        <div class="icon">
+            🌙
+        </div>
+
+        <h3>
+            Dark mode
+        </h3>
+
+        <p>
+            Switch between light and
+            dark themes.
+        </p>
+
+    </div>
+
+</section>
+
+
+<div
+    class="toast-wrap"
+    id="toasts"
+></div>
+
+
+<script
+    type="module"
+    src="/static/js/ui.js"
+></script>
+
+</body>
+
+</html>
